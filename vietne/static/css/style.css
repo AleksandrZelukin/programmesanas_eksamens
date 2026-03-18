@@ -3,9 +3,38 @@ body {
     line-height: 1.6;
     margin: 0;
     padding: 0;
-    background-color: rgb(186, 104, 214);
+    background-color: rgb(165, 231, 197);
 }
 div {
     padding: 1em;
     border-bottom: 1px solid #eee;
 }
+nav ul {
+    background-color: red;
+      }	
+  nav ul li {
+      display: inline-block;
+      }
+  nav a {
+      display: block;
+      padding: 0 10px;
+      color: white;
+      font-size: 16px;
+      line-height: 40px;
+      text-decoration: none;
+  }
+  nav a:hover { 
+    background-color: #8ea0ee;
+  }
+
+  footer {
+    position: fixed;
+    left: 0;
+    bottom: 5px;
+    width: 100%;
+    height: 60px;
+    background-color: rgba(255, 0, 0);
+    color: white;
+    text-align: center;
+    line-height:40px;
+  }
